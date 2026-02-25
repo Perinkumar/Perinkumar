@@ -1,16 +1,18 @@
-## Hi there 👋
+Hi, I'm Perinkumar 👋  
+AI Engineer from India 🇮🇳
 
-<!--
-**Perinkumar/Perinkumar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🌍 SFSU International Program (USA)  
+🤖 AI | ML | Data Analytics  
+🌾 Building AI for Agriculture  
+📈 AI for Stock Market
 
-Here are some ideas to get you started:
+Tech Stack:
+- Python, SQL
+- TensorFlow, PyTorch
+- YOLO, OpenCV
+- LLM Apps
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Projects:
+🚀 Helmet Detection AI  
+🚀 Coming: Crop Disease AI  
+🚀 Coming: Nifty AI Predictor
